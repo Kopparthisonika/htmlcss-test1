@@ -1,0 +1,391 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5f9;
+    color: #333;
+}
+
+header {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+#home h1 {
+    font-size: 2rem;
+}
+
+
+nav {
+    background-color: #0b2545;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 1em;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+
+.welcome {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 40px;
+}
+
+.welcome h2 {
+    color: #123c69;
+    font-size: 2rem;
+}
+
+
+.welcome a {
+    display: inline-block;
+    background-color: #123c69;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#about {
+    background-color: #fff8e7;
+}
+
+
+h2 {
+    color: #123c69;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+h3 {
+    color: #26734d;
+}
+
+
+ul, ol {
+    line-height: 2em;
+}
+
+
+.facility {
+    background-color: #e8f0fe;
+    padding: 15px;
+    margin: 10px;
+    border-left: 5px solid #123c69;
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+}
+
+
+.college-image {
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    outline: 3px solid #123c69;
+    outline-offset: 5px;
+}
+
+
+video, iframe {
+    max-width: 100%;
+    border: 2px solid #123c69;
+    display: block;
+    margin: 15px auto;
+}
+
+audio {
+    display: block;
+    margin: 15px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 10px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #123c69;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #e8f0fe;
+}
+
+
+form {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: #f4f7fb;
+    border: 1px solid #ccc;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #123c69;
+    color: white;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #26734d;
+}
+
+/* Float Example */
+.float-image {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    float: left;
+    margin-right: 20px;
+}
+
+/* Clear Example */
+.clear {
+    clear: both;
+}
+
+/* Canvas */
+canvas {
+    border: 2px solid black;
+    background-color: #e8f0fe;
+    display: block;
+    margin: auto;
+}
+
+/* Footer */
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Display None Example */
+.hidden {
+    display: none;
+}
+
+/* Responsive Image */
+img {
+    max-width: 100%;
+}
+
+/* General Styling */
+body {
+    font-family: Georgia, serif;
+    margin: 10px;
+    background-color: white;
+}
+
+/* Registration Form */
+form {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Input Fields */
+input[type="email"],
+input[type="password"] {
+    width: 320px;
+    height: 40px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* Labels */
+label {
+    font-size: 28px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Gender Section */
+.gender {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+input[type="radio"] {
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+}
+
+/* Course Selection */
+select {
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    background-color: #eee;
+    font-size: 18px;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background-color: #008cff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #0066cc;
+}
+
+/* Horizontal Line */
+hr {
+    margin-top: 40px;
+    border: 1px solid gray;
+}
+
+/* Float Left Box */
+.float-left {
+    width: 50%;
+    height: 180px;
+    background-color: #c2dcfa;
+    color: #234b89;
+    float: left;
+    padding: 20px;
+    box-sizing: border-box;
+    font-size: 28px;
+}
+
+/* Float Right Box */
+.float-right {
+    width: 50%;
+    height: 180px;
+    background-color: #ffdab0;
+    color: #873b1d;
+    float: right;
+    padding: 20px;
+    box-sizing: border-box;
+    font-size: 28px;
+}
+
+/* Clear Float */
+.clear {
+    clear: both;
+}
+
+/* Paragraph */
+p {
+    font-size: 28px;
+    line-height: 1.5;
+}
+
+/* CSS Box Model */
+.box-model {
+    width: 85%;
+    height: 230px;
+    background-color: #e0f2ff;
+    color: #155477;
+    border: 8px solid #008acb;
+    padding: 30px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    font-size: 28px;
+    box-sizing: content-box;
+}
+
+
+footer {
+    background-color: #10192d;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 30px;
+    font-size: 25px;
+}
+
+
+.left-box {
+    width: 50%;
+    height: 200px;
+    background-color: lightblue;
+    float: left;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.right-box {
+    width: 50%;
+    height: 200px;
+    background-color: peachpuff;
+    float: right;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.clear {
+    clear: both;
+}
